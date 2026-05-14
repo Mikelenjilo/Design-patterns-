@@ -5,6 +5,7 @@ import builder_pattern.example.components.GPSNavigator;
 import builder_pattern.example.components.Transmission;
 import builder_pattern.example.components.TripComputer;
 
+// Product class
 public class Manual {
     private final CarType carType;
     private final int seats;

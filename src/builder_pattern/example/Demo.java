@@ -10,16 +10,22 @@ public class Demo {
     public static void main(String[] args) {
         Director director = new Director();
 
-        CarBuilder builder = new CarBuilder();
-        director.constructSportsCar(builder);
+        // Director gets the concrete builder object from the client
+        // (application code). That's because application knows better which
+        // builder to use to get a specific product.
+        CarBuilder carBuilder = new CarBuilder();
+        director.constructSportsCar(carBuilder);
 
-        Car car = builder.getResult();
+        // The final product is often retrieved from a builder object, since
+        // Director is not aware and not dependent on concrete builders and
+        // products.
+        Car car = carBuilder.build();
         System.out.println("Car build:\n" + car.getCarType());
 
         CarManualBuilder manualBuilder = new CarManualBuilder();
         director.constructSportsCar(manualBuilder);
 
-        Manual carManual = manualBuilder.getResult();
+        Manual carManual = manualBuilder.build();
         System.out.println("\nCar manual built:\n" + carManual.print());
     }
 }

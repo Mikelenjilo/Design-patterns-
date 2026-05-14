@@ -1,5 +1,6 @@
 package builder_pattern.example.components;
 
+// Product feature
 public class GPSNavigator {
     private String route;
 

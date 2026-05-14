@@ -2,6 +2,7 @@ package builder_pattern.example.components;
 
 import builder_pattern.example.cars.Car;
 
+// Product feature
 public class TripComputer {
     private Car car;
 

@@ -18,36 +18,42 @@ public class CarBuilder implements Builder {
 
 
     @Override
-    public void setCarType(CarType type) {
+    public Builder setCarType(CarType type) {
         this.type = type;
+        return this;
     }
 
     @Override
-    public void setSeats(int seats) {
+    public Builder setSeats(int seats) {
         this.seats = seats;
+        return this;
     }
 
     @Override
-    public void setEngine(Engine engine) {
+    public Builder setEngine(Engine engine) {
         this.engine = engine;
+        return this;
     }
 
     @Override
-    public void setTransmission(Transmission transmission) {
+    public Builder setTransmission(Transmission transmission) {
         this.transmission = transmission;
+        return this;
     }
 
     @Override
-    public void setTripComputer(TripComputer tripComputer) {
+    public Builder setTripComputer(TripComputer tripComputer) {
         this.tripComputer = tripComputer;
+        return this;
     }
 
     @Override
-    public void setGPSNavigator(GPSNavigator gpsNavigator) {
+    public Builder setGPSNavigator(GPSNavigator gpsNavigator) {
         this.gpsNavigator = gpsNavigator;
+        return this;
     }
 
-    public Car getResult() {
+    public Car build() {
         return new Car(type, seats, engine, transmission, tripComputer, gpsNavigator);
     }
 }
