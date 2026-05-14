@@ -11,13 +11,13 @@ class BuilderDemo {
     // Director gets the concrete builder object from the client
     // (application code). That's because application knows better which
     // builder to use to get a specific product.
-    CarBuilder builder = new CarBuilder();
+    CarBuilder builder = CarBuilder();
     director.constructSportsCar(builder);
 
     // The final product is often retrieved from a builder object, since
     // Director is not aware and not dependent on concrete builders and
     // products.
-    Car car = builder.getResult();
+    Car car = builder.build();
     print("Car built:\n${car.carType}");
 
     CarManualBuilder manualBuilder = CarManualBuilder();

@@ -50,7 +50,7 @@ class CarBuilder implements Builder {
     return this;
   }
 
-  Car getResult() {
+  Car build() {
     return Car(
       carType: _type!,
       seats: _seats!,
